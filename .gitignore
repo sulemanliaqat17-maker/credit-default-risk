@@ -1,0 +1,18 @@
+# Raw dataset files & archives (do not commit to GitHub)
+home-credit-default-risk/
+data/
+*.csv
+!reports/model_comparison.csv
+*.zip
+Lecture*.pdf
+DS_Final_Project.pdf
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Saved models
+models/*.pkl
+models/*.joblib
